@@ -7,8 +7,7 @@ Welcome to the summary-marvel wiki!
 
 ![](https://github.com/yukkecs/summary-marvel/blob/master/timeline-201803.png)
 
-# 映画公開日
-
+# released
 
 | Title(JP)       | Title(EN)           | released(US,JP)         | 
 | --------------- |---------------| -------------------- |
