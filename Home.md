@@ -10,7 +10,7 @@ Welcome to the summary-marvel wiki!
 # 映画公開日
 
 
-| 映画            | Title           | 公開日(US,JP)         | 
+| Title(JP)       | Title(EN)           | released(US,JP)         | 
 | --------------- |---------------| -------------------- |
 | アイアンマン | Iron Man | 2008/5/2,2008/9/27 |
 | アイアンマン2 | Iron Man2 | 2010/5/7, 2010/6/11 |
