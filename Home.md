@@ -21,9 +21,12 @@ Welcome to the summary-marvel wiki!
 | マイティ・ソー バトルロイヤル | |           |
 | ハルク | |           |
 | アントマン | |           |
-| ガーディアンズ・オブ・ギャラクシー | |           |
-| ガーディアンズ・オブ・ギャラクシー・リミックス | |           |
+| ガーディアンズ・オブ・ギャラクシー | Guardians of the Galaxy | 2014/7/21, 2014/9/13 |
+| ガーディアンズ・オブ・ギャラクシー・リミックス | Guardians of the Galaxy Vol. 2 | 2017/5/5/, 2017/5/12 |
 | ブラックパンサー | Black Panther | 2018/2/16,2018/3/1 |
 | アベンジャーズ・インフィニティウォー | Avengers:Infinity War | 2018/4/25,2018/4/27 |
 
+# Keywords
 
+* Kree
+* INHUMANS
