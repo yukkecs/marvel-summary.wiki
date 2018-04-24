@@ -1,6 +1,5 @@
 Welcome to the summary-marvel wiki!
 
-
 # summary of marvel
 
 [TimeLine](https://app.the-timeline.jp/?key=1Ut4rFf9w9Yq52fSN3adEpi_JliuzRHwIY0euxrDrP0Q)
