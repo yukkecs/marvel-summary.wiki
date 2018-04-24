@@ -30,3 +30,12 @@ Welcome to the summary-marvel wiki!
 
 * Kree
 * INHUMANS
+
+# stones
+
+* Space stone・・・・・Tesseract
+* Mind Stone・・・Chitauri scepter(Loki7s scepter)→ヴィジョン
+* REALITY STONE・・・Aether
+* POWER STONE・・・Orb
+* TIME STONE・・・Eyg of Agamotto
+* SOUL STONE・・・??
