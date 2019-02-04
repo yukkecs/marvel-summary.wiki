@@ -21,6 +21,7 @@ Welcome to the summary-marvel wiki!
 | マイティ・ソー バトルロイヤル | Thor: Ragnarok | 2017/11/3, 2017/11/3 |
 | ハルク | The Incredible Hulk | 2008/6/13, 2008/8/1 |
 | アントマン | Ant-Man | 2015/7/17, 2015/9/19  |
+| アントマン＆ワスプ | Ant-Man and the Wasp | 2018/6/28, 2018/8/31 |
 | ガーディアンズ・オブ・ギャラクシー | Guardians of the Galaxy | 2014/7/21, 2014/9/13 |
 | ガーディアンズ・オブ・ギャラクシー・リミックス | Guardians of the Galaxy Vol. 2 | 2017/5/5/, 2017/5/12 |
 | スパイダーマン ホームカミング | | |
