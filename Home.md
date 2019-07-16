@@ -21,8 +21,8 @@ Welcome to the summary-marvel wiki!
 | スパイダーマン ホームカミング | | 2017/7/7, 2017/8/11 |
 | ブラックパンサー | Black Panther | 2018/2/16, 2018/3/1 |
 | アベンジャーズ・インフィニティウォー | Avengers:Infinity War | 2018/4/25, 2018/4/27 |
-| アヴェンジャーズ・エンドゲーム | Avngers:End Game | 2019/4, 2019/3 |
-| スパイダーマン:ファー・フロム・ホーム | Spider-man | 2019/8, 2019/7 |
+| アヴェンジャーズ・エンドゲーム | Avngers:End Game | 2018/9/15, 2018/9/9 |
+| スパイダーマン:ファー・フロム・ホーム | Spider-Man: Far From Home | 2019/7/2, 2019/6/28 |
 
 # timeline
 [TimeLine](https://app.the-timeline.jp/?key=1Ut4rFf9w9Yq52fSN3adEpi_JliuzRHwIY0euxrDrP0Q)
