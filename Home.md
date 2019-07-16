@@ -22,6 +22,7 @@ Welcome to the summary-marvel wiki!
 | ブラックパンサー | Black Panther | 2018/2/16, 2018/3/1 |
 | アベンジャーズ・インフィニティウォー | Avengers:Infinity War | 2018/4/25, 2018/4/27 |
 | アヴェンジャーズ・エンドゲーム | Avngers:End Game | 2018/9/15, 2018/9/9 |
+| キャプテン・マーベル | Captain Marvel | 2019/3/8, 2019/3/15 |
 | スパイダーマン:ファー・フロム・ホーム | Spider-Man: Far From Home | 2019/7/2, 2019/6/28 |
 
 # timeline
