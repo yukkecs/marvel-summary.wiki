@@ -18,11 +18,11 @@ Welcome to the summary-marvel wiki!
 | アントマン＆ワスプ | Ant-Man and the Wasp | 2018/6/28, 2018/8/31 |
 | ガーディアンズ・オブ・ギャラクシー | Guardians of the Galaxy | 2014/7/21, 2014/9/13 |
 | ガーディアンズ・オブ・ギャラクシー・リミックス | Guardians of the Galaxy Vol. 2 | 2017/5/5/, 2017/5/12 |
-| スパイダーマン ホームカミング | | |
+| スパイダーマン ホームカミング | | 2017/7/7, 2017/8/11 |
 | ブラックパンサー | Black Panther | 2018/2/16, 2018/3/1 |
 | アベンジャーズ・インフィニティウォー | Avengers:Infinity War | 2018/4/25, 2018/4/27 |
 | アヴェンジャーズ・エンドゲーム | Avngers:End Game | 2019/4 |
-
+| スパイダーマン:ファー・フロム・ホーム | | 2019/8, 2019/7 |
 # timeline
 [TimeLine](https://app.the-timeline.jp/?key=1Ut4rFf9w9Yq52fSN3adEpi_JliuzRHwIY0euxrDrP0Q)
 
